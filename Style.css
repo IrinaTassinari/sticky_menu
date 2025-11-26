@@ -1,0 +1,49 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+body{
+    background-color: rgb(221, 102, 164);
+    height: 5000px;
+}
+header{
+  
+    background-color: rgb(230, 11, 124);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 30px;
+    position: fixed;
+    width: 100%;
+}
+.logo{
+    width: 85px;
+    height: 85px;
+    background-color: rgb(242, 242, 11);
+    border-radius: 50%;
+}
+.menu-nav{
+    display: flex;
+    gap: 20px;
+
+}
+.menu-nav a{
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+}
+.text{
+    padding-top: 150px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+
+
+
+
+
+
+
